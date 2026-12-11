@@ -90,6 +90,33 @@
     "device": {"name": "Pixel 8, Android 15", "profile": "pixel_8", "android_api": 35, "font_scale": 1.0, "theme": "dark"}
   },
   {
+    "id": "khalid",
+    "platform": "android",
+    "profile": "Safety supervisor, 38, reads Gulf Arabic, checks the app between site inspections in Riyadh.",
+    "goal": "Open a lesson, run one calculator and ask the assistant one question, checking Arabic text, numbers and units read correctly right to left.",
+    "locale": "ar-SA",
+    "geo": [24.7136, 46.6753],
+    "device": {"name": "Pixel 7, Android 14", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "light"}
+  },
+  {
+    "id": "salma",
+    "platform": "android",
+    "profile": "HSE trainer, 52, reads Arabic, weak eyesight, uses a large font size and increased contrast.",
+    "goal": "Read every screen and complete one task without zooming, reporting any cut-off or overlapping Arabic text.",
+    "locale": "ar-EG",
+    "geo": [30.0444, 31.2357],
+    "device": {"name": "Pixel 6, Android 13, large font", "profile": "pixel_6", "android_api": 33, "font_scale": 1.6, "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "omar",
+    "platform": "android",
+    "profile": "Site worker, 26, reads Arabic, cheap small phone, flaky connection, uses the app one-handed.",
+    "goal": "Reach the main feature on the small screen, leave the app mid-task and come back, reporting anything off-screen or unreachable.",
+    "locale": "ar-EG",
+    "geo": [29.9792, 31.1342],
+    "device": {"name": "Small phone, Android 10", "profile": "Nexus 5X", "android_api": 29, "font_scale": 1.15, "theme": "dark", "network": "flaky"}
+  },
+  {
     "id": "clara",
     "platform": "ios",
     "profile": "Designer, 34, notices every misaligned pixel, refuses location access.",
